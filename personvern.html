@@ -32,9 +32,12 @@
   <li><strong>Mapbox</strong> (kart og stedsnavn). Mapbox-biblioteket sender også anonymisert bruks- og ytelsesdata og omtrentlig posisjon til Mapbox for å forbedre kartene. Dataene knyttes ikke til deg og brukes ikke til sporing eller reklame. Du kan slå dette av ved å trykke på <em>i</em>-knappen nederst på kartet. Se <a href="https://www.mapbox.com/legal/privacy">Mapbox sin personvernerklæring</a>.</li>
   <li><strong>BRouter</strong> (brouter.de) beregner ruter langs stier når du tegner en rute. Punktene du setter på kartet sendes dit.</li>
   <li><strong>Open-Meteo</strong> gir høydedata for ruten du tegner. Punktene på ruten sendes dit.</li>
-  <li><strong>Kartverket</strong> (api.kartverket.no) gir offisielle stedsnavn, som topper og vann, i søket. Bare søketeksten sendes dit, ikke hvor du er.</li>
+  <li><strong>Kartverket</strong> (api.kartverket.no) gir offisielle stedsnavn, som topper og vann, i søket. Dit sendes søketeksten, og når du velger «Fjelltopper», et kartpunkt (midten av kartet eller der du er) så toppene rundt kan finnes. Ingen bruker-ID følger med.</li>
   <li><strong>Apple Kart-søk</strong> brukes når du søker etter steder. Søketeksten og kartområdet sendes til Apple etter <a href="https://www.apple.com/legal/privacy/">Apples personvernvilkår</a>.</li>
 </ul>
+
+<h2>App Clip (QR-koder ved stistart)</h2>
+<p>Skanner du en Opptur-QR-kode, åpnes en liten versjon av appen (en App Clip) uten at du installerer noe. Ruten ligger i selve QR-koden, så den hentes ikke fra noen server. App Clip-en bruker posisjonen din bare mens den er åpen på skjermen, for å vise deg på kartet og følge turen. Kartet er Apple Kart. Høydene for ruten hentes fra Open-Meteo, og hvis koden bare inneholder et mål, beregnes ruten dit med BRouter. Det sendes bare koordinater, uten bruker-ID. Turen lagres bare på telefonen, og iOS sletter App Clip-en og dataene dens automatisk når den ikke har vært brukt på en stund.</p>
 
 <h2>Varsler, kamera og bilder</h2>
 <p>Varsler (hver kilometer, halvveis, fremme og hvis du kommer bort fra ruten) lages lokalt på telefonen. Kameraet brukes bare når du selv tar et bilde for å dele en tur. Opptur lagrer bare i Bilder når du ber om det.</p>
@@ -56,11 +59,11 @@
 <p>Hvis vi endrer hvordan appen behandler data, oppdaterer vi denne siden og datoen øverst.</p>
 
 <h2>Kontakt</h2>
-<p>Dahlen Consulting<br>E-post: <a href="mailto:REPLACE-ME@example.com">REPLACE-ME@example.com</a></p>
+<p>Dahlen Consulting<br>E-post: <a href="mailto:oppturapp@icloud.com">oppturapp@icloud.com</a></p>
 
 <hr>
 <h2 lang="en">In English</h2>
-<p lang="en">Opptur has no accounts and no ads, and there is no server of ours that receives your data. Your hikes, history and recent searches stay on your device. Your location is used to show you on the map, find places nearby and track hike progress, including in the background while a hike is active. To show maps, route along trails and calculate elevation, the app sends coordinates to Mapbox, BRouter, Open-Meteo and Apple Maps search. Search text (but not your location) is also sent to the Norwegian Mapping Authority (Kartverket) to find official place names. The Mapbox SDK sends anonymous usage and performance data and approximate location to Mapbox. This data is not linked to you and is not used for tracking. You can opt out with the <em>i</em> button on the map. Contact: REPLACE-ME@example.com.</p>
+<p lang="en">Opptur has no accounts and no ads, and there is no server of ours that receives your data. Your hikes, history and recent searches stay on your device. Your location is used to show you on the map, find places nearby and track hike progress, including in the background while a hike is active. To show maps, route along trails and calculate elevation, the app sends coordinates to Mapbox, BRouter, Open-Meteo and Apple Maps search. Search text is also sent to the Norwegian Mapping Authority (Kartverket) to find official place names; when you pick «Fjelltopper» (peaks), a map point (the map centre or your position) is sent so nearby summits can be found. No user ID is included. The App Clip opened from trailhead QR codes uses your location only while it is on screen, shows Apple Maps, and sends only coordinates to Open-Meteo and BRouter; the route itself is stored in the QR code. The Mapbox SDK sends anonymous usage and performance data and approximate location to Mapbox. This data is not linked to you and is not used for tracking. You can opt out with the <em>i</em> button on the map. Contact: oppturapp@icloud.com.</p>
 </main>
 </body>
 </html>
