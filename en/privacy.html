@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy – Opptur</title>
+<link rel="alternate" hreflang="nb" href="https://duttenn.github.io/OppturPage/personvern.html">
+<link rel="alternate" hreflang="en" href="https://duttenn.github.io/OppturPage/en/privacy.html">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="lang"><a href="../personvern.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','nb')}catch(e){}">Norsk</a><span aria-current="true">English</span></nav>
+<main class="doc">
+<p class="back"><a href="./">← Opptur</a></p>
+<h1>Privacy policy for Opptur</h1>
+<p class="muted">Last updated: 7 December 2026</p>
+
+<p>Opptur is made by Dahlen Consulting. We built the app to collect as little as possible: you need no account, there are no ads, and we have no server of our own that receives your data.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li><strong>Hikes and routes</strong> that you draw or import (GPX files).</li>
+  <li><strong>History</strong>: date, distance, time, elevation gain and the track you walked.</li>
+  <li><strong>Recent searches</strong> for places.</li>
+  <li><strong>Offline maps</strong> that you download for a hike, and <strong>weather forecasts</strong> that have been fetched, so they don't have to be fetched again.</li>
+  <li><strong>Photos</strong> you take to share a hike. They are only saved to Photos if you choose to.</li>
+</ul>
+<p>This is stored only on your device. We have no access to it. If you delete the app, the data is deleted too.</p>
+
+<h2>Location</h2>
+<p>The app uses your location to show you on the map, find hikes and places nearby and follow your progress on a hike. While a hike is active, the app keeps using your location in the background, so that progress, arrival time and alerts stay correct. When the hike has ended, background use stops. The blue location indicator in the status bar shows when it is in use.</p>
+
+<h2>Services the app gets data from</h2>
+<p>To show maps, find trails, calculate elevation and show the weather, the app sends the necessary coordinates to these services. This only happens when the feature is used, and no user ID is included.</p>
+<ul>
+  <li><strong>Mapbox</strong> (maps and place names). When you save a route, its end point is sent to Mapbox to find a name for the hike (for example the peak you're heading for). If you download maps for offline use, the map for the area around the route is fetched from Mapbox. The Mapbox library also sends anonymous usage and performance data and approximate location to Mapbox to improve the maps. This data is not linked to you and is not used for tracking or advertising. You can turn it off by tapping the <em>i</em> button at the bottom of the map. See <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
+  <li><strong>BRouter</strong> (brouter.de) calculates routes along trails when you draw a route. The points you place on the map are sent there.</li>
+  <li><strong>Open-Meteo</strong> provides elevation data for the route you draw. The points on the route are sent there. If Open-Meteo doesn't respond, elevations are fetched from the <strong>Norwegian Mapping Authority</strong> (Kartverket, ws.geonorge.no) instead.</li>
+  <li><strong>The Norwegian Meteorological Institute</strong> (MET Norway, api.met.no) provides the weather forecast for the hike. The hike's starting point is sent there, rounded to about 100 metres. The weather is only fetched when you look at a hike, and is kept on the phone for a while so it isn't fetched more often than necessary.</li>
+  <li><strong>The Norwegian Mapping Authority</strong> (Kartverket, api.kartverket.no) provides official place names, such as peaks and lakes, in search. The search text is sent there, and when you pick «Peaks» on the map, a map point (the centre of the map or where you are) so the peaks around it can be found. No user ID is included.</li>
+  <li><strong>Apple Maps search</strong> is used when you search for places, and when you pick categories such as Views, Lakes, Food, Parking and Half an hour away on the map. The search text and the map area are sent to Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+</ul>
+
+<h2>App Clip (QR codes at trailheads)</h2>
+<p>If you scan an Opptur QR code, a small version of the app (an App Clip) opens without you installing anything. The route is stored in the QR code itself, so it isn't fetched from any server. The App Clip uses your location only while it is open on screen, to show you on the map and follow the hike. The map is Apple Maps. Elevations for the route are fetched from Open-Meteo, and if the code only contains a destination, the route there is calculated with BRouter. Only coordinates are sent, with no user ID. The hike is stored only on the phone, and iOS deletes the App Clip and its data automatically when it hasn't been used for a while.</p>
+
+<h2>Notifications, camera and photos</h2>
+<p>Notifications (every kilometre, halfway, on arrival and if you leave the route) are created locally on the phone. The camera is only used when you take a photo to share a hike. Opptur only saves to Photos when you ask it to.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>We don't sell data or share it with advertisers.</li>
+  <li>We don't track you across apps and websites.</li>
+  <li>We have no user accounts and no database of personal data of our own.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Opptur is not aimed specifically at children and does not knowingly collect information about children.</p>
+
+<h2>Your rights</h2>
+<p>Since your data is only on your device, you are in full control. You can delete hikes and history in the app, or delete the app. If you have questions, contact us at the address below. You can also complain to the Norwegian Data Protection Authority (Datatilsynet).</p>
+
+<h2>Changes</h2>
+<p>If we change how the app handles data, we will update this page and the date at the top.</p>
+
+<h2>Contact</h2>
+<p>Dahlen Consulting<br>Email: <a href="mailto:oppturapp@icloud.com">oppturapp@icloud.com</a></p>
+</main>
+</body>
+</html>
