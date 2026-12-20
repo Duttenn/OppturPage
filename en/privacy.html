@@ -14,14 +14,15 @@
 <main class="doc">
 <p class="back"><a href="./">← Opptur</a></p>
 <h1>Privacy policy for Opptur</h1>
-<p class="muted">Last updated: 7 December 2026</p>
+<p class="muted">Last updated: 20 December 2026</p>
 
 <p>Opptur is made by Dahlen Consulting. We built the app to collect as little as possible: you need no account, there are no ads, and we have no server of our own that receives your data.</p>
 
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Hikes and routes</strong> that you draw or import (GPX files).</li>
-  <li><strong>History</strong>: date, distance, time, elevation gain and the track you walked.</li>
+  <li><strong>Hikes and routes</strong> that you record, draw or import (GPX files).</li>
+  <li><strong>History</strong> contains date, distance, time, elevation gain, measurements of your pace in different terrain and detected breaks with location and duration. When you follow a planned route, History shows the planned route up to where you ended. A simplified copy of the route may remain in History even if you delete the route from Hikes.</li>
+  <li>Opptur estimates your pace and usual breaks on the phone from up to 15 hikes. If you delete a hike from History, it is no longer included.</li>
   <li><strong>Recent searches</strong> for places.</li>
   <li><strong>Offline maps</strong> that you download for a hike, and <strong>weather forecasts</strong> that have been fetched, so they don't have to be fetched again.</li>
   <li><strong>Photos</strong> you take to share a hike. They are only saved to Photos if you choose to.</li>
@@ -31,12 +32,14 @@
 <h2>Location</h2>
 <p>The app uses your location to show you on the map, find hikes and places nearby and follow your progress on a hike. While a hike is active, the app keeps using your location in the background, so that progress, arrival time and alerts stay correct. When the hike has ended, background use stops. The blue location indicator in the status bar shows when it is in use.</p>
 
+<p>When you save a recording as a route, you can turn off «Get name and elevations online». The GPS track is then saved without these lookups. Maps and weather still use their usual services.</p>
+
 <h2>Services the app gets data from</h2>
 <p>To show maps, find trails, calculate elevation and show the weather, the app sends the necessary coordinates to these services. This only happens when the feature is used, and no user ID is included.</p>
 <ul>
-  <li><strong>Mapbox</strong> (maps and place names). When you save a route, its end point is sent to Mapbox to find a name for the hike (for example the peak you're heading for). If you download maps for offline use, the map for the area around the route is fetched from Mapbox. The Mapbox library also sends anonymous usage and performance data and approximate location to Mapbox to improve the maps. This data is not linked to you and is not used for tracking or advertising. You can turn it off by tapping the <em>i</em> button at the bottom of the map. See <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
-  <li><strong>BRouter</strong> (brouter.de) calculates routes along trails when you draw a route. The points you place on the map are sent there.</li>
-  <li><strong>Open-Meteo</strong> provides elevation data for the route you draw. The points on the route are sent there. If Open-Meteo doesn't respond, elevations are fetched from the <strong>Norwegian Mapping Authority</strong> (Kartverket, ws.geonorge.no) instead.</li>
+  <li><strong>Mapbox</strong> (maps and place names). When you save a drawn or recorded route, the start, destination and end point may be sent to Mapbox to find a name for the hike (for example the peak you're heading for). If you download maps for offline use, the map for the area around the route is fetched from Mapbox. The Mapbox library also sends anonymous usage and performance data and approximate location to Mapbox to improve the maps. This data is not linked to you and is not used for tracking or advertising. You can turn it off by tapping the <em>i</em> button at the bottom of the map. See <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
+  <li><strong>BRouter</strong> (brouter.de) calculates routes along trails when you draw a route. The points you place on the map are sent there. To show the way to a route, your position and the point you are heading for are sent.</li>
+  <li><strong>Open-Meteo</strong> provides elevation data for map results and routes, including when you save a recording as a route. Selected points on the route, and your position when the walking time to a destination is calculated, may be sent there. If Open-Meteo doesn't respond, elevations are fetched from the <strong>Norwegian Mapping Authority</strong> (Kartverket, ws.geonorge.no) instead.</li>
   <li><strong>The Norwegian Meteorological Institute</strong> (MET Norway, api.met.no) provides the weather forecast for the hike. The hike's starting point is sent there, rounded to about 100 metres. The weather is only fetched when you look at a hike, and is kept on the phone for a while so it isn't fetched more often than necessary.</li>
   <li><strong>The Norwegian Mapping Authority</strong> (Kartverket, api.kartverket.no) provides official place names, such as peaks and lakes, in search. The search text is sent there, and when you pick «Peaks» on the map, a map point (the centre of the map or where you are) so the peaks around it can be found. No user ID is included.</li>
   <li><strong>Apple Maps search</strong> is used when you search for places, and when you pick categories such as Views, Lakes, Food, Parking and Half an hour away on the map. The search text and the map area are sent to Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
