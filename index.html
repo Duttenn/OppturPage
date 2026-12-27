@@ -7,13 +7,15 @@
 <meta name="description" content="Opptur er turappen som viser når du er fremme. Tegn ruter som følger stiene, finn utsiktspunkter i nærheten og følg turen fra låseskjermen. Gratis, uten konto og reklame.">
 <meta property="og:title" content="Opptur – turer i ditt tempo">
 <meta property="og:description" content="Tegn ruter som følger stiene, få et tidsanslag basert på tempoet ditt og del toppturen. Gratis for iPhone.">
-<meta property="og:image" content="img/aktiv-tur.jpg">
+<meta property="og:image" content="https://duttenn.github.io/OppturPage/img/aktiv-tur.jpg">
 <!-- Safari på iPhone viser et «Åpne i App Store»-banner øverst -->
 <meta name="apple-itunes-app" content="app-id=6754339393">
 <link rel="icon" href="icon.png">
+<link rel="canonical" href="https://duttenn.github.io/OppturPage/">
 <link rel="alternate" hreflang="nb" href="https://duttenn.github.io/OppturPage/">
 <link rel="alternate" hreflang="en" href="https://duttenn.github.io/OppturPage/en/">
-<script>try{if(!localStorage.getItem('lang')&&!(navigator.languages||[navigator.language]).some(function(l){return /^(nb|nn|no)\b/i.test(l)}))location.replace('en/')}catch(e){}</script>
+<!-- Søkeroboter melder seg som engelskspråklige og må slippe omdirigeringen, ellers blir ikke den norske siden indeksert -->
+<script>try{if(!/bot|crawl|spider|Google-InspectionTool/i.test(navigator.userAgent)&&!localStorage.getItem('lang')&&!(navigator.languages||[navigator.language]).some(function(l){return /^(nb|nn|no)\b/i.test(l)}))location.replace('en/')}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
