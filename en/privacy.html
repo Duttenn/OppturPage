@@ -16,9 +16,9 @@
 <main class="doc">
 <p class="back"><a href="./">← Opptur</a></p>
 <h1>Privacy policy for Opptur</h1>
-<p class="muted">Last updated: 20 December 2026</p>
+<p class="muted">Last updated: 27 December 2026</p>
 
-<p>Opptur is made by Dahlen Consulting. We built the app to collect as little as possible: you need no account, there are no ads, and we have no server of our own that receives your data.</p>
+<p>Opptur is made by Dahlen Consulting. We built the app to collect as little as possible: you need no account with us, there are no ads, and we have no server of our own that receives your data. If you create or join a shared list, the hikes you choose are shared through iCloud.</p>
 
 <h2>What stays on your phone</h2>
 <ul>
@@ -29,7 +29,18 @@
   <li><strong>Offline maps</strong> that you download for a hike, and <strong>weather forecasts</strong> that have been fetched, so they don't have to be fetched again.</li>
   <li><strong>Photos</strong> you take to share a hike. They are only saved to Photos if you choose to.</li>
 </ul>
-<p>This is stored only on your device. We have no access to it. If you delete the app, the data is deleted too.</p>
+<p>This is stored only on your device, unless you add a hike to a shared list yourself. We have no access to it. If you delete the app, the data on your phone is deleted too.</p>
+
+<h2>Shared lists</h2>
+<p>Shared lists are optional and use Apple's iCloud. Nothing is shared until you add a hike to a list yourself.</p>
+<ul>
+  <li><strong>What is shared</strong> is the name you enter, the route with its start and end, date and time, distance, duration and elevation gain for the hikes you add, and the comments and likes you give. Breaks and your terrain pace are not shared.</li>
+  <li><strong>Who can see it:</strong> the people in the list. The person who created the list decides who is invited, and can let others invite or open the list to anyone with the link.</li>
+  <li><strong>Storage:</strong> The list is stored in the iCloud account of the person who created it, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. A copy is kept on the phones of the people in the list. We cannot read the lists.</li>
+  <li><strong>Deletion:</strong> Open a shared list, tap “More” and “Sharing and privacy”, and choose “Delete what I’ve shared”. This deletes the lists you created, for everyone. Your hikes, comments, likes and name are removed from other people’s lists, and you leave them. You can also remove a single hike or comment. If you only leave a list, or delete the app, whatever you have not removed stays with the others. If you have already deleted the app, you can install it again with the same Apple Account and delete from there.</li>
+  <li><strong>Notifications:</strong> Apple sends a notification to the others when something is new in the list.</li>
+  <li><strong>Reporting:</strong> If you report content, an email to us opens with the name of the list, the name of the person who wrote it and the text itself. We only receive it if you send it. Who you have blocked is stored only on your phone.</li>
+</ul>
 
 <h2>Location</h2>
 <p>The app uses your location to show you on the map, find hikes and places nearby and follow your progress on a hike. While a hike is active, the app keeps using your location in the background, so that progress, arrival time and alerts stay correct. When the hike has ended, background use stops. The blue location indicator in the status bar shows when it is in use.</p>
@@ -41,7 +52,7 @@
 <ul>
   <li><strong>Mapbox</strong> (maps and place names). When you save a drawn or recorded route, the start, destination and end point may be sent to Mapbox to find a name for the hike (for example the peak you're heading for). If you download maps for offline use, the map for the area around the route is fetched from Mapbox. The Mapbox library also sends anonymous usage and performance data and approximate location to Mapbox to improve the maps. This data is not linked to you and is not used for tracking or advertising. You can turn it off by tapping the <em>i</em> button at the bottom of the map. See <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
   <li><strong>BRouter</strong> (brouter.de) calculates routes along trails when you draw a route. The points you place on the map are sent there. To show the way to a route, your position and the point you are heading for are sent.</li>
-  <li><strong>Open-Meteo</strong> provides elevation data for map results and routes, including when you save a recording as a route. Selected points on the route, and your position when the walking time to a destination is calculated, may be sent there. If Open-Meteo doesn't respond, elevations are fetched from the <strong>Norwegian Mapping Authority</strong> (Kartverket, ws.geonorge.no) instead.</li>
+  <li><strong>Open-Meteo</strong> provides elevation data for map results and routes, including when a route is opened from a QR code. Selected points on the route, and your position when the walking time to a destination is calculated, may be sent there. If Open-Meteo doesn't respond, elevations are fetched from the <strong>Norwegian Mapping Authority</strong> (Kartverket, ws.geonorge.no) instead. When you save a recording as a route, it is the other way round: points along the track are sent to Kartverket, and to Open-Meteo if Kartverket has no elevations for them.</li>
   <li><strong>The Norwegian Meteorological Institute</strong> (MET Norway, api.met.no) provides the weather forecast for the hike. The hike's starting point is sent there, rounded to about 100 metres. The weather is only fetched when you look at a hike, and is kept on the phone for a while so it isn't fetched more often than necessary.</li>
   <li><strong>The Norwegian Mapping Authority</strong> (Kartverket, api.kartverket.no) provides official place names, such as peaks and lakes, in search. The search text is sent there, and when you pick «Peaks» on the map, a map point (the centre of the map or where you are) so the peaks around it can be found. No user ID is included.</li>
   <li><strong>Apple Maps search</strong> is used when you search for places, and when you pick categories such as Views, Lakes, Food, Parking and Half an hour away on the map. The search text and the map area are sent to Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
@@ -51,7 +62,7 @@
 <p>If you scan an Opptur QR code, a small version of the app (an App Clip) opens without you installing anything. The route is stored in the QR code itself, so it isn't fetched from any server. The App Clip uses your location only while it is open on screen, to show you on the map and follow the hike. The map is Apple Maps. Elevations for the route are fetched from Open-Meteo, and if the code only contains a destination, the route there is calculated with BRouter. Only coordinates are sent, with no user ID. The hike is stored only on the phone, and iOS deletes the App Clip and its data automatically when it hasn't been used for a while.</p>
 
 <h2>Notifications, camera and photos</h2>
-<p>Notifications (every kilometre, halfway, on arrival and if you leave the route) are created locally on the phone. The camera is only used when you take a photo to share a hike. Opptur only saves to Photos when you ask it to.</p>
+<p>Notifications during a hike (every kilometre, halfway, on arrival and if you leave the route) are created locally on the phone. Notifications about shared lists come through Apple. The camera is only used when you take a photo to share a hike. Opptur only saves to Photos when you ask it to.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -64,7 +75,7 @@
 <p>Opptur is not aimed specifically at children and does not knowingly collect information about children.</p>
 
 <h2>Your rights</h2>
-<p>Since your data is only on your device, you are in full control. You can delete hikes and history in the app, or delete the app. If you have questions, contact us at the address below. You can also complain to the Norwegian Data Protection Authority (Datatilsynet).</p>
+<p>Your data is on your device, and in iCloud if you use shared lists. You can delete hikes and history in the app, remove what you have added to a shared list, or delete the app. If you have questions, contact us at the address below. You can also complain to the Norwegian Data Protection Authority (Datatilsynet).</p>
 
 <h2>Changes</h2>
 <p>If we change how the app handles data, we will update this page and the date at the top.</p>
